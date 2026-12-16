@@ -14,13 +14,13 @@ If you don't know what SMASH is, it is a JavaScript to Bash transpiler.
 
 To install SMASH:
 
-https://github.com/activelore/SMASH
+https://github.com/flaneurette/SMASH
 
 Install:
 
 ```
 1. Download the .deb file
-wget https://github.com/activelore/SMASH/raw/refs/heads/main/builds/smash_1.3-0_all.deb
+wget https://github.com/flaneurette/SMASH/raw/refs/heads/main/builds/smash_1.3-0_all.deb
 
 2. Install the package
 sudo dpkg -i smash_1.3-0_all.deb
